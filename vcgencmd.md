@@ -1,6 +1,6 @@
 [vcgencmd]], shorthand for VideoCore Generic Command, can configure and query several parameters of the Raspberry Pi processor (ARM and VC cores).
 
-A full list of available options can be consulted by using `vcgencmd commands`. As of 9th April 2018, the available commands for [[Raspberry Pi firmware|firmware]] 362371 are:
+A full list of available options can be consulted by using `vcgencmd commands`. As of 9th April 2018, the available commands for [[firmware|Raspberry Pi firmware]] 362371 are:
 
 ```
 # vcgencmd commands

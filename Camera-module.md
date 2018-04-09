@@ -12,3 +12,6 @@ If you are willing to access the camera using [[V4L]] interface (like a plain we
 v4l2-ctl --set-fmt-video=width=2592,height=1944,pixelformat=3
 v4l2-ctl --stream-mmap=3 --stream-count=1 --stream-to=somefile.jpg
 ```
+
+## References
+* https://www.geeetech.com/wiki/index.php/Raspberry_Pi_Camera_Module

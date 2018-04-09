@@ -1,7 +1,8 @@
 The default/official camera module for Raspberry Pi is connected to the ([[CSI]]) bus connector (usually by means of a short flexible ribbon cable).
 
 There are three versions of the camera:
-* The first generation uses a [[OmniVision OV5647]] sensor, with 5 megapixels, supporting resolution of 2592x1944 stills or videos at 1920x1080 with 30 frames per second.
+* The first generation uses a [[OmniVision OV5647]] CMOS imaging sensor, with 5 megapixels, supporting resolution of 2592x1944 stills or videos at 1920x1080 with 30 frames per second.
+* The second generation uses a [[Sony IMX 219]] CMOS imaging sensor, with 8 megapixels.
 
 The configuration of the cable is usually done using `raspi-config`. Select the menu `` and `Camera`, then enabling it. 
 

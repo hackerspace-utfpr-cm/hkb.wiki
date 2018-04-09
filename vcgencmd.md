@@ -76,7 +76,7 @@ The command `get_config [config <parameter>|int|str]` Will print the values of c
 
 ## Show firmware version
 
-The command `version` shows the current firmware version.
+The command `version` shows the current [[Raspberry Pi firmware|firmware]] version.
 
 ```
 # vcgencmd version

@@ -4,7 +4,7 @@ There are three versions of the camera:
 * The first generation uses a [[OmniVision OV5647]] CMOS imaging sensor, with 5 megapixels, supporting resolution of 2592x1944 stills or videos at 1920x1080 with 30 frames per second.
 * The second generation uses a [[Sony IMX 219]] CMOS imaging sensor, with 8 megapixels.
 
-The configuration of the cable is usually done using `raspi-config`. Select the menu `` and `Camera`, then enabling it. 
+The configuration of the cable is usually done using `raspi-config`. Select the menu `` and `Camera`, then enabling it. That should set the parameter ``start_x=1`` in the [[config.php]], which enables the camera.
 
 Using the camera usually requires some extra GPU memory. Configure it accordingly (check [[Raspberry Pi GPU]] for details.
 

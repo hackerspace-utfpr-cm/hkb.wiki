@@ -4,11 +4,8 @@ In the Raspberry Pi, the CSI connector consists of a surface mount ZIF 15 socket
 
 The second interface consists of SCL/SDA  lines, which is a bidirectional control link. For a 1 Gb bandwidth, the specification defines six pins consisting of two for data, two for control, and two for clock. For 2 Gb bandwidth, eight pins consisting of four for data (two lanes), two for control, and two for clock are required. There is also an additional pair of data lines for serial communication to set the bridge registers.
 
-
-
-
 ## References
 * https://mipi.org/specifications/camera-and-imaging
 * https://mipi.org/specifications/csi-2
 * https://mipi.org/specifications/camera-command-set
-# https://www.petervis.com/Raspberry_PI/Raspberry_Pi_CSI/Raspberry_Pi_CSI_Camera_Interface.html
+* https://www.petervis.com/Raspberry_PI/Raspberry_Pi_CSI/Raspberry_Pi_CSI_Camera_Interface.html

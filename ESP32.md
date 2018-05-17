@@ -1,7 +1,6 @@
 ESP32 is a low cost, low power microcontrollers with integrated WiFi and dual-mode Bluetooth.
 
 ## Features
-== Features ==
 * Processor: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz
 * Memory: 520 KiB SRAM
 * Wireless connectivity:

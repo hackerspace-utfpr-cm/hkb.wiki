@@ -1,4 +1,7 @@
 # Software
+## [[Linux kernel]]
+* https://github.com/raspberrypi/linux
+
 ## [[Linux distributions]]
 * [[Fedora]]
 * [[Raspbian]]
